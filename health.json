@@ -1,5 +1,34 @@
 [
   {
+    "at": "2026-12-31T23:44:48.173Z",
+    "checks": [
+      {
+        "path": "/",
+        "status": 200,
+        "result": "ok",
+        "ms": 859
+      },
+      {
+        "path": "/blog",
+        "status": 200,
+        "result": "ok",
+        "ms": 1095
+      },
+      {
+        "path": "/blog/admin-blogger-server-proxy-optimistic-locks-and-inert-html-import",
+        "status": 404,
+        "result": "http",
+        "ms": 881,
+        "retry": {
+          "path": "/blog/admin-blogger-server-proxy-optimistic-locks-and-inert-html-import",
+          "status": 404,
+          "result": "http",
+          "ms": 71
+        }
+      }
+    ]
+  },
+  {
     "at": "2026-12-31T18:12:17.280Z",
     "checks": [
       {
