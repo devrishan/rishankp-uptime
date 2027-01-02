@@ -1,5 +1,28 @@
 [
   {
+    "at": "2027-01-02T08:35:37.541Z",
+    "checks": [
+      {
+        "path": "/",
+        "status": 200,
+        "result": "ok",
+        "ms": 1478
+      },
+      {
+        "path": "/blog",
+        "status": 200,
+        "result": "ok",
+        "ms": 1152
+      },
+      {
+        "path": "/blog/admin-blogger-server-proxy-optimistic-locks-and-inert-html-import",
+        "status": 200,
+        "result": "ok",
+        "ms": 1286
+      }
+    ]
+  },
+  {
     "at": "2027-01-02T01:44:29.290Z",
     "checks": [
       {
